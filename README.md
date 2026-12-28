@@ -25,3 +25,12 @@ Open index.html in a browser using Live Server.
 ## Privacy
 
 Password evaluation happens locally in the browser.
+## Testing
+
+| Password | Expected Result |
+|----------|-----------------|
+| abc | Weak |
+| Abc12345 | Medium |
+| Abc123@45 | Strong |
+
+Test the show, hide and clear buttons.
