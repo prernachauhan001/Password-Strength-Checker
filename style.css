@@ -94,3 +94,12 @@ input:focus {
 button:hover {
     opacity: 0.85;
 }
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+
+    button {
+        font-size: 14px;
+    }
+}
