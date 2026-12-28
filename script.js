@@ -48,3 +48,12 @@ toggle.addEventListener("click", function () {
         toggle.textContent = "Show Password";
     }
 });
+function updateRequirement(id, valid) {
+    const item = document.getElementById(id);
+
+    if (valid) {
+        item.style.color = "green";
+    } else {
+        item.style.color = "#666666";
+    }
+}
