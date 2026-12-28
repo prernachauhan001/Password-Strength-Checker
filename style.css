@@ -58,3 +58,9 @@ button {
     color: white;
     cursor: pointer;
 }
+.requirements {
+    text-align: left;
+    padding-left: 20px;
+    color: #666666;
+    font-size: 14px;
+}
