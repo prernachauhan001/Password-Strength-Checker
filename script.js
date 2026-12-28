@@ -12,3 +12,12 @@ function calculateStrength(value) {
 
     return score;
 }
+password.addEventListener("input", function () {
+    const score = calculateStrength(password.value);
+
+    if (password.value.length === 0) {
+        strength.textContent = "";
+    } else if (score <= 2) {
+        strength.textContent = "Weak password";
+    }
+});
