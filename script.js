@@ -66,3 +66,10 @@ toggle.addEventListener("click", function () {
         toggle.textContent = "Show Password";
     }
 });
+const clearButton = document.getElementById("clear");
+
+clearButton.addEventListener("click", function () {
+    password.value = "";
+    password.dispatchEvent(new Event("input"));
+    password.focus();
+});
