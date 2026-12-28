@@ -69,3 +69,7 @@ button {
     color: #777777;
     text-align: right;
 }
+#clear {
+    background: #dc2626;
+    margin-left: 8px;
+}
