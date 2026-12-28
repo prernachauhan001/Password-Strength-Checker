@@ -73,3 +73,8 @@ button {
     background: #dc2626;
     margin-left: 8px;
 }
+.tip {
+    margin-top: 20px;
+    font-size: 12px;
+    color: #777777;
+}
