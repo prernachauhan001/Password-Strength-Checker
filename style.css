@@ -27,3 +27,12 @@ body {
     align-items: center;
     min-height: 100vh;
 }
+input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
