@@ -53,6 +53,8 @@ password.addEventListener("input", function () {
     updateRequirement("upper", /[A-Z]/.test(password.value));
     updateRequirement("number", /[0-9]/.test(password.value));
     updateRequirement("special", /[^A-Za-z0-9]/.test(password.value));
+        document.getElementById("counter").textContent =
+        "Characters: " + password.value.length;
 });
 
 toggle.addEventListener("click", function () {
