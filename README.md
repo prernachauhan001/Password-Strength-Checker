@@ -34,3 +34,14 @@ Password evaluation happens locally in the browser.
 | Abc123@45 | Strong |
 
 Test the show, hide and clear buttons.
+
+## Future Improvements
+
+- Dark mode
+- Password breach checking
+- Additional security guidance
+
+## Disclaimer
+
+This tool provides a basic password strength estimate.
+It does not guarantee password security.
