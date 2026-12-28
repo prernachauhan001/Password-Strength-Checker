@@ -1,0 +1,27 @@
+# Password Strength Checker
+
+A web application that evaluates password strength.
+
+## Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+
+## Features
+
+- Password strength detection
+- Strength progress bar
+- Password requirements
+- Show and hide password
+- Character counter
+- Clear password button
+- Responsive design
+
+## How to Run
+
+Open index.html in a browser using Live Server.
+
+## Privacy
+
+Password evaluation happens locally in the browser.
