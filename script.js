@@ -1,3 +1,4 @@
+const bar = document.getElementById("strength-bar");
 const password = document.getElementById("password");
 const strength = document.getElementById("strength");
 
@@ -25,5 +26,14 @@ password.addEventListener("input", function () {
 }
 else {
     strength.textContent = "Strong password";
+}
+bar.style.width = (score * 20) + "%";
+
+if (score <= 2) {
+    bar.style.background = "red";
+} else if (score <= 4) {
+    bar.style.background = "orange";
+} else {
+    bar.style.background = "green";
 }
 });
