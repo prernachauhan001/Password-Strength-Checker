@@ -78,3 +78,8 @@ button {
     font-size: 12px;
     color: #777777;
 }
+input:focus {
+    outline: none;
+    border-color: #4f46e5;
+    box-shadow: 0 0 5px #a5b4fc;
+}
