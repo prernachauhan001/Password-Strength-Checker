@@ -20,4 +20,7 @@ password.addEventListener("input", function () {
     } else if (score <= 2) {
         strength.textContent = "Weak password";
     }
+    else if (score <= 4) {
+    strength.textContent = "Medium password";
+}
 });
