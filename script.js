@@ -50,6 +50,9 @@ password.addEventListener("input", function () {
 
     updateRequirement("length", password.value.length >= 8);
     updateRequirement("lower", /[a-z]/.test(password.value));
+    updateRequirement("upper", /[A-Z]/.test(password.value));
+updateRequirement("number", /[0-9]/.test(password.value));
+updateRequirement("special", /[^A-Za-z0-9]/.test(password.value));
 });
 
 toggle.addEventListener("click", function () {
