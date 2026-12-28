@@ -1,6 +1,7 @@
-const bar = document.getElementById("strength-bar");
 const password = document.getElementById("password");
 const strength = document.getElementById("strength");
+const bar = document.getElementById("strength-bar");
+const toggle = document.getElementById("toggle");
 
 function calculateStrength(value) {
     let score = 0;
@@ -13,31 +14,43 @@ function calculateStrength(value) {
 
     return score;
 }
+
+function updateRequirement(id, valid) {
+    const item = document.getElementById(id);
+
+    if (valid) {
+        item.style.color = "green";
+    } else {
+        item.style.color = "#666666";
+    }
+}
+
 password.addEventListener("input", function () {
     const score = calculateStrength(password.value);
+
+    bar.style.width = (score * 20) + "%";
+
+    if (score <= 2) {
+        bar.style.background = "red";
+    } else if (score <= 4) {
+        bar.style.background = "orange";
+    } else {
+        bar.style.background = "green";
+    }
 
     if (password.value.length === 0) {
         strength.textContent = "";
     } else if (score <= 2) {
         strength.textContent = "Weak password";
+    } else if (score <= 4) {
+        strength.textContent = "Medium password";
+    } else {
+        strength.textContent = "Strong password";
     }
-    else if (score <= 4) {
-    strength.textContent = "Medium password";
-}
-else {
-    strength.textContent = "Strong password";
-}
-bar.style.width = (score * 20) + "%";
 
-if (score <= 2) {
-    bar.style.background = "red";
-} else if (score <= 4) {
-    bar.style.background = "orange";
-} else {
-    bar.style.background = "green";
-}
+    updateRequirement("length", password.value.length >= 8);
+    updateRequirement("lower", /[a-z]/.test(password.value));
 });
-const toggle = document.getElementById("toggle");
 
 toggle.addEventListener("click", function () {
     if (password.type === "password") {
@@ -48,12 +61,3 @@ toggle.addEventListener("click", function () {
         toggle.textContent = "Show Password";
     }
 });
-function updateRequirement(id, valid) {
-    const item = document.getElementById(id);
-
-    if (valid) {
-        item.style.color = "green";
-    } else {
-        item.style.color = "#666666";
-    }
-}
